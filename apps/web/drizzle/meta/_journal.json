@@ -2724,6 +2724,20 @@
       "when": 1796120825757,
       "tag": "0388_sevdesk_bankumsaetze_trigger",
       "breakpoints": true
+    },
+    {
+      "idx": 382,
+      "version": "7",
+      "when": 1796082053883,
+      "tag": "0382_sevdesk_anfangsbestand",
+      "breakpoints": true
+    },
+    {
+      "idx": 383,
+      "version": "7",
+      "when": 1796082059308,
+      "tag": "0383_sevdesk_anfangsbestand_trigger",
+      "breakpoints": true
     }
   ]
 }
